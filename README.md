@@ -17,6 +17,10 @@ This repository contains C++ source code for college Data Structures and Algorit
 | 09 | Binary Search | `Report-09-Binary-Search.cpp` |
 | 10 | Bubble Sort (Ascending) | `Report-10-Bubble-Sort-Ascending.cpp` |
 | 11 | Bubble Sort (Descending) | `Report-11-Bubble-Sort-Descending.cpp` |
+| 12 | Quick Sort (Ascending) | `Report-12-Quick-Sort-Ascending.cpp` |
+| 13 | Quick Sort (Descending) | `Report-13-Quick-Sort-Descending.cpp` |
+| 14 | Merge Sort (Ascending) | `Report-14-Merge-Sort-Ascending.cpp` |
+| 15 | Merge Sort (Descending) | `Report-15-Merge-Sort-Descending.cpp` |
 
 ## How to Run
 
